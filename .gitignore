@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results_*/
+results_*.zip
+*_work/
